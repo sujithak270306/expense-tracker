@@ -1,22 +1,22 @@
-# 💰 Expense Tracker
+# Expense Tracker
 
-A simple and clean Expense Tracker app built with Python and Streamlit. Track your daily expenses, view your spending, and manage your money better.
+A simple web app to add, view, delete, and total daily expenses. Data is saved permanently in a SQLite database.
 
-## ✨ Features
-- Add new expenses with category, amount, and date
-- View all expenses in a table
-- Delete expenses
-- Filter by category
-- Total spending summary
-- Clean and simple UI
-
-## 🛠️ Tech Used
+## Tech Stack
 - Python
-- Streamlit
-- SQLite / Pandas
+- Flask
+- SQLite
+- HTML / CSS
 
-## 🚀 How to Run
-1. Clone the repo
-```bash
-git clone https://github.com/sujithak270306/expense-tracker.git
-cd expense-tracker
+## Features
+- Add an expense with item name and amount
+- View all expenses
+- Delete an expense
+- Automatic total calculation
+- Data persists after restarting the app
+
+## How to Run
+pip install flask
+python app.py
+
+Then open http://127.0.0.1:5000
